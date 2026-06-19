@@ -1,0 +1,43 @@
+{
+  "name": "FavorPan",
+  "tagline": {
+    "zh": "关注 AI Agent 与一人公司实践的探索者",
+    "en": "Exploring AI Agents & the One-Person Company"
+  },
+  "role": {
+    "zh": "前端开发工程师",
+    "en": "Frontend Developer"
+  },
+  "intro": {
+    "zh": "热衷于制造各种 agent 来解决真实痛点。目前专注于 AI Agent 开发与一人公司的实践路径，用代码将想法变成产品，用 agent 放大个人产能。",
+    "en": "I build agents to solve real problems. Currently focused on AI agent development and the one-person company model: turning ideas into products through code, amplifying individual output with agents."
+  },
+  "currently_exploring": {
+    "zh": ["AI Agent 开发", "一人公司实践", "用代码解决痛点需求"],
+    "en": ["AI Agent Development", "One-Person Company", "Building Solutions with Code"]
+  },
+  "social": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/FavorPan",
+      "handle": "FavorPan",
+      "group": "professional"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/FavorPan",
+      "handle": "@FavorPan",
+      "group": "social"
+    },
+    {
+      "platform": "Douyin",
+      "url": "https://www.douyin.com/user/22799129947",
+      "handle": "Favor Pan",
+      "group": "creator"
+    }
+  ],
+  "contact": {
+    "email": "favorpan@qq.com",
+    "wechat": "favorpan"
+  }
+}
