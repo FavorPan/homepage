@@ -1,72 +1,106 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Writing - FavorPan</title>
-  <meta name="description" content="Writing and thoughts by FavorPan on AI agents, frontend development, and the one-person company model.">
-  <meta property="og:title" content="Writing - FavorPan">
-  <meta property="og:description" content="Writing and thoughts by FavorPan.">
-  <meta property="og:type" content="website">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/base.css">
-  <link rel="stylesheet" href="assets/css/components.css">
-  <link rel="stylesheet" href="assets/css/animations.css">
-  <link rel="stylesheet" href="assets/css/layout.css">
-</head>
-<body>
-
-  <nav class="nav">
-    <div class="container">
-      <a href="index.html" class="nav-brand">FP</a>
-      <ul class="nav-links">
-        <li><a href="index.html" data-page="home">Home</a></li>
-        <li><a href="projects.html" data-page="projects">Projects</a></li>
-        <li><a href="writing.html" data-page="writing">Writing</a></li>
-        <li><a href="contact.html" data-page="contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <main class="page page-entrance">
-
-    <section class="page-header">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Writing - FavorPan</title>
+    <meta
+      name="description"
+      content="Writing and thoughts by FavorPan on AI agents, frontend development, and the one-person company model."
+    />
+    <meta property="og:title" content="Writing - FavorPan" />
+    <meta
+      property="og:description"
+      content="Writing and thoughts by FavorPan."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/article.css" />
+  </head>
+  <body>
+    <nav class="nav">
       <div class="container">
-        <div class="section-label">Notes</div>
-        <h1 class="page-header-title">Writing</h1>
-        <p class="page-header-desc">
-          Thoughts on AI agents, frontend development, and building as a one-person company.
+        <a href="index.html" class="nav-brand">FP</a>
+        <ul class="nav-links">
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li><a href="projects.html" data-page="projects">Projects</a></li>
+          <li><a href="writing.html" data-page="writing">Writing</a></li>
+          <li><a href="contact.html" data-page="contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="page page-entrance">
+      <section class="page-header">
+        <div class="container">
+          <div class="section-label">Notes</div>
+          <h1 class="page-header-title">Writing</h1>
+          <p class="page-header-desc">
+            Thoughts on AI agents, frontend development, and building as a
+            one-person company.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="writing-list">
+            <a
+              href="codegraph-vs-codebase-memory.html"
+              class="writing-item writing-item-card reveal"
+            >
+              <div class="writing-item-body">
+                <div class="writing-item-meta">
+                  <span class="writing-item-date">2026-06-30</span>
+                  <span class="tag tag-accent" style="font-size: 0.625rem"
+                    >AI</span
+                  >
+                  <span class="tag" style="font-size: 0.625rem">Tools</span>
+                </div>
+                <h2 class="writing-item-title">
+                  56k星打不过23k星？聊聊这两个让AI编程助手开挂的代码图谱工具
+                </h2>
+                <p class="writing-item-desc">
+                  CodeGraph 与
+                  codebase-memory-mcp，两个几乎一模一样的需求，星数却差了一倍多。更离谱的是，星多的那个功能反而少。
+                </p>
+              </div>
+              <div class="writing-item-arrow" aria-hidden="true">→</div>
+            </a>
+          </div>
+
+          <div class="writing-more reveal">
+            <a
+              href="https://www.douyin.com/user/22799129947"
+              class="btn btn-outline"
+              target="_blank"
+              rel="noopener"
+            >
+              More on Douyin
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p class="footer-text">
+          FavorPan &copy; 2026 - <a href="contact.html">Get in touch</a>
         </p>
       </div>
-    </section>
+    </footer>
 
-    <section class="section">
-      <div class="container">
-        <div class="empty-state reveal">
-          <div class="empty-state-icon">[...]</div>
-          <h2 class="empty-state-title">Coming Soon</h2>
-          <p class="empty-state-desc">
-            技术文章和思考笔记正在整理中。目前技术分享主要通过抖音视频发布，欢迎关注。
-            <span class="lang-en">Writing and notes are being organized. For now, find my technical content on Douyin.</span>
-          </p>
-          <a href="https://v.douyin.com/seDDMh7qEJo/" class="btn btn-outline" target="_blank" rel="noopener" style="margin-top: var(--space-lg);">
-            Follow on Douyin
-          </a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p class="footer-text">FavorPan &copy; 2026 - <a href="contact.html">Get in touch</a></p>
-    </div>
-  </footer>
-
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/interactions.js"></script>
-</body>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/interactions.js"></script>
+  </body>
 </html>

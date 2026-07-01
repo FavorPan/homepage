@@ -276,13 +276,81 @@
 
 .writing-item {
   display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: var(--space-lg) var(--space-xl);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: all var(--duration-normal) var(--ease-out-expo);
+}
+
+.writing-item:hover {
+  background: var(--bg-surface-hover);
+  border-color: var(--border-default);
+  transform: translateY(-2px);
+}
+
+.writing-item-body {
+  flex: 1;
+}
+
+.writing-item-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.writing-item-date {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.writing-item-title {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.4;
+  margin-bottom: var(--space-sm);
+  letter-spacing: -0.01em;
+}
+
+.writing-item-desc {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  max-width: 65ch;
+  margin-bottom: 0;
+}
+
+.writing-item-arrow {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: transform var(--duration-fast) var(--ease-out-expo),
+              color var(--duration-fast) var(--ease-out-expo);
+}
+
+.writing-item:hover .writing-item-arrow {
+  transform: translateX(4px);
+  color: var(--accent);
+}
+
+/* Writing list - simple row style (for compact lists) */
+.writing-item-row {
+  display: flex;
   align-items: baseline;
   gap: var(--space-lg);
   padding: var(--space-md) 0;
   border-bottom: 1px solid var(--border-subtle);
 }
 
-.writing-item-date {
+.writing-item-row .writing-item-date {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: var(--text-muted);
@@ -290,7 +358,50 @@
   min-width: 80px;
 }
 
-.writing-item-title {
+.writing-item-row .writing-item-title {
   font-size: 1rem;
   color: var(--text-secondary);
+}
+
+/* --- Writing more / CTAs --- */
+.writing-more {
+  margin-top: var(--space-2xl);
+  text-align: center;
+}
+
+/* --- Writing Feature Grid (homepage writing section) --- */
+.writing-feature-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  max-width: 720px;
+}
+
+/* --- Writing list card style (for writing.html) --- */
+@media (max-width: 640px) {
+  .writing-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+
+  .writing-item-arrow {
+    display: none;
+  }
+
+  .writing-entry {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+
+  .writing-entry-body {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+
+  .writing-entry-arrow {
+    display: none;
+  }
 }

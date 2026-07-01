@@ -368,3 +368,64 @@
   max-width: 40ch;
   margin: 0 auto;
 }
+
+/* --- Writing Entry Card --- */
+.writing-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xl);
+  padding: var(--space-xl);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: all var(--duration-normal) var(--ease-out-expo);
+}
+
+.writing-entry:hover {
+  background: var(--bg-surface-hover);
+  border-color: var(--border-default);
+  transform: translateY(-2px);
+}
+
+.writing-entry-text {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.writing-entry-text .lang-en {
+  display: block;
+  margin-top: var(--space-xs);
+  color: var(--text-muted);
+  font-size: 0.875em;
+  line-height: 1.6;
+}
+
+.writing-entry-arrow {
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: transform var(--duration-fast) var(--ease-out-expo),
+              color var(--duration-fast) var(--ease-out-expo);
+}
+
+.writing-entry:hover .writing-entry-arrow {
+  transform: translateX(4px);
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .writing-entry {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+
+  .writing-entry-arrow {
+    display: none;
+  }
+}
