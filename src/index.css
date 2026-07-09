@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #DEDBC8;
+  --font-serif: "Instrument Serif", Georgia, serif;
+}
+
+* {
+  font-family: 'Almarai', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #000000;
+    color: #E1E0CC;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: rgba(225, 224, 204, 0.2);
+    color: #E1E0CC;
+  }
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #000;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(225, 224, 204, 0.15);
+    border-radius: 3px;
+  }
+}
+
+/* Fractal noise overlay for hero video (baseFrequency 0.85, numOctaves 3) */
+.noise-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Subtle fractal noise background for Features section (baseFrequency 0.9, numOctaves 4) */
+.bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Article prose styles */
+.prose-article {
+  color: rgba(225, 224, 204, 0.75);
+  font-size: 1.0625rem;
+  line-height: 1.8;
+}
+.prose-article p {
+  margin-bottom: 1.5rem;
+}
+.prose-article h2 {
+  color: #E1E0CC;
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 400;
+  margin-top: 3rem;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.01em;
+}
+.prose-article h3 {
+  color: #E1E0CC;
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+.prose-article h4 {
+  color: rgba(225, 224, 204, 0.85);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.prose-article strong {
+  color: #E1E0CC;
+  font-weight: 700;
+}
+.prose-article a {
+  color: rgba(225, 224, 204, 0.6);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose-article a:hover {
+  color: #E1E0CC;
+}
+.prose-article ul {
+  margin-bottom: 1.5rem;
+  padding-left: 1.5rem;
+}
+.prose-article li {
+  margin-bottom: 0.5rem;
+}
+.prose-article ul li {
+  list-style-type: disc;
+}
+.prose-article pre {
+  background: rgba(225, 224, 204, 0.03);
+  border: 1px solid rgba(225, 224, 204, 0.08);
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+  overflow-x: auto;
+}
+.prose-article code {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 0.875rem;
+  color: rgba(225, 224, 204, 0.85);
+  background: rgba(225, 224, 204, 0.05);
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+}
+.prose-article pre code {
+  background: none;
+  padding: 0;
+  font-size: 0.875rem;
+  color: rgba(225, 224, 204, 0.85);
+}
+.prose-article blockquote {
+  border-left: 2px solid rgba(225, 224, 204, 0.2);
+  padding-left: 1.25rem;
+  margin-left: 0;
+  margin-bottom: 1.5rem;
+  color: rgba(225, 224, 204, 0.55);
+  font-style: italic;
+}
+
+/* Navbar pill link: cream at 0.8 opacity, full cream on hover/active */
+.nav-link {
+  color: rgba(225, 224, 204, 0.8);
+  transition: color 0.2s ease;
+  text-decoration: none;
+}
+.nav-link:hover,
+.nav-link.is-active {
+  color: #E1E0CC;
+}

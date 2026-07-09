@@ -1,0 +1,36 @@
+[
+  {
+    "id": "ai-daily-pulse",
+    "name": "AI Daily Pulse",
+    "description": {
+      "zh": "AI 资讯聚合与推送工具，追踪 AI 领域每日动态，帮助开发者高效获取关键信息。",
+      "en": "AI news aggregation and push notification tool. Tracks daily AI developments and helps developers stay informed efficiently."
+    },
+    "url": "https://github.com/FavorPan/ai-daily-pulse",
+    "demo": "https://ai-daily-pulse.top",
+    "tags": ["AI", "Agent", "Automation"],
+    "featured": true
+  },
+  {
+    "id": "ai-skill-bridge",
+    "name": "AI Skill Bridge",
+    "description": {
+      "zh": "跨工具 AI 技能分发方案，让技能在不同 AI 工具间无缝流转，提升工作流效率。",
+      "en": "Cross-tool AI skill distribution solution. Enables skills to flow seamlessly between different AI tools and improves workflow efficiency."
+    },
+    "url": "https://github.com/FavorPan/ai-skill-bridge",
+    "tags": ["AI", "Skill Distribution", "Tooling"],
+    "featured": false
+  },
+  {
+    "id": "hermes-skill-cleaner",
+    "name": "Hermes Skill Cleaner",
+    "description": {
+      "zh": "AI 技能清理与优化工具，保持技能库整洁高效，减少冗余和冲突。",
+      "en": "AI skill cleaning and optimization tool. Keeps skill libraries clean and efficient, reducing redundancy and conflicts."
+    },
+    "url": "https://github.com/FavorPan/hermes-skill-cleaner",
+    "tags": ["AI", "Optimization", "Tooling"],
+    "featured": false
+  }
+]
