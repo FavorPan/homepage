@@ -8,6 +8,7 @@
     },
     "url": "https://github.com/FavorPan/ai-daily-pulse",
     "demo": "https://ai-daily-pulse.top",
+    "image": "ai-daily-pulse.png",
     "tags": ["AI", "Agent", "Automation"],
     "featured": true
   },
@@ -32,5 +33,18 @@
     "url": "https://github.com/FavorPan/hermes-skill-cleaner",
     "tags": ["AI", "Optimization", "Tooling"],
     "featured": false
+  },
+  {
+    "id": "idea-coding",
+    "name": "Idea Coding",
+    "description": {
+      "zh": "给 AI Coding 新手看的项目发现网站，帮你看清项目亮点，匹配用得上的 Skill / 工具，并生成一段能直接开工的提示词。",
+      "en": "A project discovery site for AI coding beginners. Surfaces project highlights, matches reusable skills and tools, and generates a ready-to-use prompt to start building."
+    },
+    "url": "https://github.com/FavorPan/idea-coding",
+    "demo": "https://ideacoding.favorhub.top",
+    "image": "idea-coding.png",
+    "tags": ["AI", "Discovery", "Prompt"],
+    "featured": true
   }
 ]

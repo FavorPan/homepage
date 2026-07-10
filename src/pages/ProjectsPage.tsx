@@ -1,11 +1,22 @@
 import { ArrowUpRight, ExternalLink } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import WordsPullUp from '../components/animation/WordsPullUp'
-import aiDailyPulse from '../../assets/images/ai-daily-pulse.png'
 import projectsData from '../data/projects.json'
 
+// Eagerly import all project images so they can be resolved by filename
+// from the data file at build time.
+const projectImages = import.meta.glob<{ default: string }>(
+  '../../assets/images/*.png',
+  { eager: true },
+)
+
+function resolveImage(filename?: string): string | undefined {
+  if (!filename) return undefined
+  return projectImages[`../../assets/images/${filename}`]?.default
+}
+
 export default function ProjectsPage() {
-  const featuredProject = projectsData.find(p => p.featured)
+  const featuredProjects = projectsData.filter(p => p.featured)
   const otherProjects = projectsData.filter(p => !p.featured)
 
   return (
@@ -25,52 +36,61 @@ export default function ProjectsPage() {
         </div>
       </section>
 
-      {/* Featured project */}
+      {/* Featured projects */}
       <section className="px-6 pb-12">
         <div className="max-w-6xl mx-auto">
-          <div className="bg-[#212121] rounded-3xl overflow-hidden">
-            <div className="aspect-video overflow-hidden">
-              <img
-                src={aiDailyPulse}
-                alt={featuredProject?.name}
-                className="w-full h-full object-cover"
-              />
-            </div>
-            <div className="p-8 md:p-12">
-              <h2 className="text-2xl md:text-3xl mb-4 tracking-tight" style={{ color: '#E1E0CC' }}>
-                {featuredProject?.name}
-              </h2>
-              <p className="text-gray-400 text-base leading-relaxed mb-6">
-                {featuredProject?.description.zh}
-              </p>
-              <div className="flex flex-wrap gap-2 mb-8">
-                {featuredProject?.tags.map(tag => (
-                  <span key={tag} className="text-gray-500 text-xs tracking-wide">
-                    {tag}
-                  </span>
-                ))}
-              </div>
-              <div className="flex gap-4">
-                <a
-                  href={featuredProject?.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-primary text-black rounded-full px-6 py-3 text-sm font-medium no-underline inline-flex items-center gap-2"
-                >
-                  GitHub <ArrowUpRight size={16} />
-                </a>
-                {featuredProject?.demo && (
-                  <a
-                    href={featuredProject.demo}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="bg-[#2a2a2a] text-[#E1E0CC]/70 rounded-full px-6 py-3 text-sm font-medium no-underline inline-flex items-center gap-2"
-                  >
-                    Live Demo <ExternalLink size={16} />
-                  </a>
-                )}
-              </div>
-            </div>
+          <div className="flex flex-col gap-6">
+            {featuredProjects.map(project => {
+              const image = resolveImage(project.image)
+              return (
+                <div key={project.id} className="bg-[#212121] rounded-3xl overflow-hidden">
+                  {image && (
+                    <div className="aspect-video overflow-hidden">
+                      <img
+                        src={image}
+                        alt={project.name}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                  )}
+                  <div className="p-8 md:p-12">
+                    <h2 className="text-2xl md:text-3xl mb-4 tracking-tight" style={{ color: '#E1E0CC' }}>
+                      {project.name}
+                    </h2>
+                    <p className="text-gray-400 text-base leading-relaxed mb-6">
+                      {project.description.zh}
+                    </p>
+                    <div className="flex flex-wrap gap-2 mb-8">
+                      {project.tags.map(tag => (
+                        <span key={tag} className="text-gray-500 text-xs tracking-wide">
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                    <div className="flex gap-4">
+                      <a
+                        href={project.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="bg-primary text-black rounded-full px-6 py-3 text-sm font-medium no-underline inline-flex items-center gap-2"
+                      >
+                        GitHub <ArrowUpRight size={16} />
+                      </a>
+                      {project.demo && (
+                        <a
+                          href={project.demo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="bg-[#2a2a2a] text-[#E1E0CC]/70 rounded-full px-6 py-3 text-sm font-medium no-underline inline-flex items-center gap-2"
+                        >
+                          Live Demo <ExternalLink size={16} />
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                </div>
+              )
+            })}
           </div>
         </div>
       </section>

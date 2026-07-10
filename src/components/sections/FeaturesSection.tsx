@@ -22,12 +22,12 @@ const projectCards = [
   },
   {
     num: '02',
-    title: 'AI Skill Bridge.',
+    title: 'Idea Coding.',
     icon: `${ICON_BASE}hf_20260405_171741_ed9845ab-f5b2-4018-8ce7-07cc01823522.png&w=1280&q=85`,
     items: [
-      'Cross-tool skill flow',
-      'Workflow integration',
-      'Seamless handoff',
+      'Project discovery',
+      'Skill & tool matching',
+      'Ready-to-use prompts',
     ],
   },
   {
