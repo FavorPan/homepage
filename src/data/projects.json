@@ -46,5 +46,16 @@
     "image": "idea-coding.png",
     "tags": ["AI", "Discovery", "Prompt"],
     "featured": true
+  },
+  {
+    "id": "solo-founder-mentor",
+    "name": "Solo Founder Mentor",
+    "description": {
+      "zh": "一人公司导师 Skill —— 融合五派一人出海方法论的 Claude Code 技能，用「泼冷水 + 方法论对比」的方式帮独立创业者厘清困惑，给出可验证的下一步。",
+      "en": "A Claude Code Skill that helps solo founders cut through confusion. Fuses five schools of one-person-overseas-company methodology into actionable advice, delivered in a cold-water + methodology-contrast voice."
+    },
+    "url": "https://github.com/FavorPan/solo-founder-mentor",
+    "tags": ["AI", "Skill", "Methodology"],
+    "featured": false
   }
 ]
