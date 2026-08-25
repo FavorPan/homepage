@@ -3,6 +3,7 @@ import { motion, useInView } from 'framer-motion'
 import { ArrowRight, Check } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import WordsPullUpMultiStyle from '../animation/WordsPullUpMultiStyle'
+import foshanImage from '../../../assets/images/foshan-venue-atlas.png'
 
 const CARD_EASE = [0.22, 1, 0.36, 1] as const
 
@@ -32,12 +33,12 @@ const projectCards = [
   },
   {
     num: '03',
-    title: 'Hermes Skill Cleaner.',
-    icon: `${ICON_BASE}hf_20260405_171809_f56666dc-c099-4778-ad82-9ad4f209567b.png&w=1280&q=85`,
+    title: 'Foshan Venue Atlas.',
+    icon: foshanImage,
     items: [
-      'Skill library cleanup',
-      'Redundancy removal',
-      'Conflict reduction',
+      'Foshan venue guide',
+      'Episodic releases',
+      'Landmark stadiums',
     ],
   },
 ]

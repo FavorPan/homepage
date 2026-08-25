@@ -57,5 +57,17 @@
     "url": "https://github.com/FavorPan/solo-founder-mentor",
     "tags": ["AI", "Skill", "Methodology"],
     "featured": false
+  },
+  {
+    "id": "foshan-venue-atlas",
+    "name": "Foshan Venue Atlas",
+    "description": {
+      "zh": "佛山场馆图鉴 —— 以系列形式系统记录佛山的体育与文化场馆。EP01 聚焦世纪莲体育场，带你了解这座地标场馆的方方面面。",
+      "en": "An episodic illustrated guide to Foshan's sports and cultural venues. EP01 focuses on Century Lotus Stadium, taking you through every facet of this landmark."
+    },
+    "url": "https://stadium.favorhub.top",
+    "image": "foshan-venue-atlas.png",
+    "tags": ["Venue", "Guide", "Foshan"],
+    "featured": true
   }
 ]

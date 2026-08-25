@@ -15,6 +15,12 @@ function resolveImage(filename?: string): string | undefined {
   return projectImages[`../../assets/images/${filename}`]?.default
 }
 
+// Primary link button label: GitHub repos keep their label, deployed sites
+// show as a generic call-to-action.
+function linkLabel(url: string): string {
+  return /github\.com/.test(url) ? 'GitHub' : 'Visit Site'
+}
+
 export default function ProjectsPage() {
   const featuredProjects = projectsData.filter(p => p.featured)
   const otherProjects = projectsData.filter(p => !p.featured)
@@ -74,7 +80,7 @@ export default function ProjectsPage() {
                         rel="noopener noreferrer"
                         className="bg-primary text-black rounded-full px-6 py-3 text-sm font-medium no-underline inline-flex items-center gap-2"
                       >
-                        GitHub <ArrowUpRight size={16} />
+                        {linkLabel(project.url)} <ArrowUpRight size={16} />
                       </a>
                       {project.demo && (
                         <a
@@ -122,7 +128,7 @@ export default function ProjectsPage() {
                   rel="noopener noreferrer"
                   className="bg-[#2a2a2a] rounded-full px-5 py-2.5 text-[#E1E0CC] text-sm font-medium no-underline inline-flex items-center gap-2 w-fit"
                 >
-                  GitHub <ArrowUpRight size={16} />
+                  {linkLabel(project.url)} <ArrowUpRight size={16} />
                 </a>
               </div>
             ))}
