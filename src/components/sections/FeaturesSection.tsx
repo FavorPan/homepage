@@ -3,7 +3,7 @@ import { motion, useInView } from 'framer-motion'
 import { ArrowRight, Check } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import WordsPullUpMultiStyle from '../animation/WordsPullUpMultiStyle'
-import foshanImage from '../../../assets/images/foshan-venue-atlas.png'
+import favorcutIcon from '../../../assets/images/favorcut-icon.png'
 
 const CARD_EASE = [0.22, 1, 0.36, 1] as const
 
@@ -23,22 +23,22 @@ const projectCards = [
   },
   {
     num: '02',
+    title: 'FavorCut.',
+    icon: favorcutIcon,
+    items: [
+      'AI motion video workflow',
+      '101 Remotion components',
+      '16:9 & 9:16 native',
+    ],
+  },
+  {
+    num: '03',
     title: 'Idea Coding.',
     icon: `${ICON_BASE}hf_20260405_171741_ed9845ab-f5b2-4018-8ce7-07cc01823522.png&w=1280&q=85`,
     items: [
       'Project discovery',
       'Skill & tool matching',
       'Ready-to-use prompts',
-    ],
-  },
-  {
-    num: '03',
-    title: 'Foshan Venue Atlas.',
-    icon: foshanImage,
-    items: [
-      'Foshan venue guide',
-      'Episodic releases',
-      'Landmark stadiums',
     ],
   },
 ]

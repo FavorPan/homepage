@@ -13,6 +13,19 @@
     "featured": true
   },
   {
+    "id": "favorcut",
+    "name": "FavorCut",
+    "description": {
+      "zh": "AI Agent 驱动的开源动态视频工作流 —— 把口播稿与录音交给 AI，自动完成本地词级字幕、口误粗剪、101 个精选 Remotion 组件选型与 16:9 / 9:16 双画幅渲染输出。",
+      "en": "Open-source AI agent-driven motion video workflow. Turns spoken scripts and voiceovers into polished 16:9 & 9:16 Remotion videos with local ASR and 101 curated components."
+    },
+    "url": "https://github.com/FavorPan/favorcut",
+    "demo": "https://favorcut.favorhub.top",
+    "image": "favorcut.png",
+    "tags": ["AI", "Video", "Remotion"],
+    "featured": true
+  },
+  {
     "id": "ai-skill-bridge",
     "name": "AI Skill Bridge",
     "description": {
